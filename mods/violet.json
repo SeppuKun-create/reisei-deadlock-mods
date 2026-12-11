@@ -1,0 +1,30 @@
+{
+  "id": "violet-barefoot-custom-ultimate",
+  "title": "Violet - Barefoot & Custom Ultimate",
+  "availability": "available",
+  "isNsfw": true,
+  "description": "Combined version of a barefoot Violet model mod and a custom ultimate music replacement. Original model and materials belong to their respective creator; music belongs to its rights holders. Compilation by Reisei.",
+  "contentType": "skins",
+  "release": {
+    "id": "release-1",
+    "contentRevision": "revision-1",
+    "version": "1.0.0",
+    "artifacts": [
+      {
+        "id": "violet-combined-zip",
+        "filename": "Violet_Barefoot_Custom_Ultimate.zip",
+        "format": "zip",
+        "download": {
+          "url": "../files/Violet_Barefoot_Custom_Ultimate.zip"
+        },
+        "size": 22430354,
+        "hashes": {
+          "sha256": "bc97f122c47ee066e9bb420d0ff1f58e075373ad9178a429d4f69688bd0aec63"
+        }
+      }
+    ],
+    "installation": {
+      "mode": "manual"
+    }
+  }
+}

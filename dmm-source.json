@@ -1,0 +1,20 @@
+{
+  "format": "dmm-source",
+  "protocolVersion": "1.0",
+  "sourceId": "reisei-deadlock-mods",
+  "name": "Reisei's Mod Collection",
+  "gameId": "deadlock",
+  "catalog": {
+    "kind": "static",
+    "indexUrl": "./catalog.json"
+  },
+  "networkOrigins": {
+    "api": [
+      "https://SeppuKun-create.github.io"
+    ],
+    "downloads": [
+      "https://SeppuKun-create.github.io"
+    ],
+    "media": []
+  }
+}
