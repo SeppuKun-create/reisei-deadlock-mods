@@ -10,11 +10,13 @@
   },
   "networkOrigins": {
     "api": [
-      "https://SeppuKun-create.github.io"
+      "https://seppukun-create.github.io"
     ],
     "downloads": [
-      "https://SeppuKun-create.github.io"
+      "https://seppukun-create.github.io"
     ],
-    "media": []
+    "media": [
+      "https://seppukun-create.github.io"
+    ]
   }
 }

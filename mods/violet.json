@@ -3,7 +3,7 @@
   "title": "Violet - Barefoot & Custom Ultimate",
   "availability": "available",
   "isNsfw": true,
-  "description": "Combined version of a barefoot Violet model mod and a custom ultimate music replacement. Original model and materials belong to their respective creator; music belongs to its rights holders. Compilation by Reisei.",
+  "description": "Barefoot Violet with paint details and custom ultimate music. Original model and materials belong to their respective creator; music belongs to its rights holders. Compilation and music adaptation by Rei.",
   "contentType": "skins",
   "release": {
     "id": "release-1",
@@ -26,5 +26,9 @@
     "installation": {
       "mode": "manual"
     }
-  }
+  },
+  "author": "Rei",
+  "images": [
+    "../images/violet-cover.webp"
+  ]
 }
