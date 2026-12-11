@@ -1,11 +1,11 @@
 {
-  "snapshotId": "reisei-3",
+  "snapshotId": "reisei-4",
   "items": [
     {
       "id": "violet-barefoot-custom-ultimate",
       "title": "Violet - Barefoot & Custom Ultimate",
       "availability": "available",
-      "isNsfw": true,
+      "isNsfw": false,
       "detailUrl": "./mods/violet.json"
     }
   ]
