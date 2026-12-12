@@ -2,7 +2,7 @@
   "id": "yamato",
   "title": "Yamato — Custom Skins & Usseewa Ult",
   "availability": "available",
-  "isNsfw": null,
+  "isNsfw": false,
   "description": "Four Yamato skin variants with custom ultimate music: Ado — Usseewa.\n\n### Features\n- Four selectable skin variants: RED, BLUE, BLACK-RED and WHITE.\n- Custom music during Shadow Form transformation (Delay) and active Shadow Form (Loop).\n- Audio transitions, timing and volume tuned by Rei.\n\n### Credits\n- **Kirill Senzu** — original skins and original cover artwork.\n- **Rei** — mod compilation, audio customization and cover adaptation.\n- **Ado** — Usseewa (performed by Ado).",
   "descriptionFormat": "markdown",
   "author": "Rei",
@@ -20,56 +20,56 @@
     "https://seppukun-create.github.io/reisei-deadlock-mods/images/yamato-cover.webp"
   ],
   "release": {
-    "id": "yamato-release-1",
-    "contentRevision": "yamato-revision-1",
-    "version": "1.0.0",
+    "id": "yamato-release-2",
+    "contentRevision": "yamato-revision-2",
+    "version": "1.0.1",
     "artifacts": [
       {
         "id": "yamato-skin-1-zip",
-        "filename": "Yamato_Skin_1.zip",
+        "filename": "YAMATO_RED.zip",
         "format": "zip",
         "download": {
-          "url": "../files/Yamato_Skin_1.zip"
+          "url": "../files/YAMATO_RED.zip"
         },
-        "size": 30980082,
+        "size": 30980076,
         "hashes": {
-          "sha256": "4435123c2af47b4310c715aab88f85d1034ddf21e5ac19657fa0e5e71f79411b"
+          "sha256": "b4131600313f815637965540947a8000211a83c386fc0dadef2b9625f9b74af1"
         }
       },
       {
         "id": "yamato-skin-2-zip",
-        "filename": "Yamato_Skin_2.zip",
+        "filename": "YAMATO_BLUE.zip",
         "format": "zip",
         "download": {
-          "url": "../files/Yamato_Skin_2.zip"
+          "url": "../files/YAMATO_BLUE.zip"
         },
-        "size": 39031465,
+        "size": 39031461,
         "hashes": {
-          "sha256": "12e47be02a55cda5a62fef574da9dd55412c8c0b2d33b083a8592ab5d809f5b4"
+          "sha256": "1662af9f444321140f8b87c1f2b10268ddddb954b5656144d6714dc98e04f7a3"
         }
       },
       {
         "id": "yamato-skin-3-zip",
-        "filename": "Yamato_Skin_3.zip",
+        "filename": "YAMATO_BLACK-RED.zip",
         "format": "zip",
         "download": {
-          "url": "../files/Yamato_Skin_3.zip"
+          "url": "../files/YAMATO_BLACK-RED.zip"
         },
-        "size": 54083682,
+        "size": 54083688,
         "hashes": {
-          "sha256": "a494880f42a64392a4e41d393a1f83fe74182ddb5dd0ef3f57543dc44e8d09ba"
+          "sha256": "93c2a8f9e28d44e0545c1ddeb83de281e3d547977c93372acb7d5e626f5e7f24"
         }
       },
       {
         "id": "yamato-skin-4-zip",
-        "filename": "Yamato_Skin_4.zip",
+        "filename": "YAMATO_WHITE.zip",
         "format": "zip",
         "download": {
-          "url": "../files/Yamato_Skin_4.zip"
+          "url": "../files/YAMATO_WHITE.zip"
         },
-        "size": 60310864,
+        "size": 60310862,
         "hashes": {
-          "sha256": "d7dd8171155855c34e8afd62d4490dbea8d16b53b460ca66718f2e3c87c269a1"
+          "sha256": "74f4ed75d3509e50c0ebd3558bea29fb2bfbb60ed0ab79499399f45363177164"
         }
       }
     ],
@@ -82,7 +82,7 @@
           "files": [
             {
               "artifactId": "yamato-skin-1-zip",
-              "path": "Yamato_Skin_1.vpk"
+              "path": "YAMATO_RED.vpk"
             }
           ]
         },
@@ -92,7 +92,7 @@
           "files": [
             {
               "artifactId": "yamato-skin-2-zip",
-              "path": "Yamato_Skin_2.vpk"
+              "path": "YAMATO_BLUE.vpk"
             }
           ]
         },
@@ -102,7 +102,7 @@
           "files": [
             {
               "artifactId": "yamato-skin-3-zip",
-              "path": "Yamato_Skin_3.vpk"
+              "path": "YAMATO_BLACK-RED.vpk"
             }
           ]
         },
@@ -112,7 +112,7 @@
           "files": [
             {
               "artifactId": "yamato-skin-4-zip",
-              "path": "Yamato_Skin_4.vpk"
+              "path": "YAMATO_WHITE.vpk"
             }
           ]
         }
@@ -135,6 +135,7 @@
           ]
         }
       ]
-    }
+    },
+    "changelog": "Renamed skin archives and VPK files to show their colors. Models and audio unchanged."
   }
 }
