@@ -1,0 +1,140 @@
+{
+  "id": "yamato",
+  "title": "Yamato — Custom Skins & Usseewa Ult",
+  "availability": "available",
+  "isNsfw": null,
+  "description": "Four Yamato skin variants with custom ultimate music: Ado — Usseewa.\n\n### Features\n- Four selectable skin variants: RED, BLUE, BLACK-RED and WHITE.\n- Custom music during Shadow Form transformation (Delay) and active Shadow Form (Loop).\n- Audio transitions, timing and volume tuned by Rei.\n\n### Credits\n- **Kirill Senzu** — original skins and original cover artwork.\n- **Rei** — mod compilation, audio customization and cover adaptation.\n- **Ado** — Usseewa (performed by Ado).",
+  "descriptionFormat": "markdown",
+  "author": "Rei",
+  "hero": "yamato",
+  "contentType": "skins",
+  "tags": [
+    "yamato",
+    "skin",
+    "ultimate",
+    "music",
+    "ado",
+    "usseewa"
+  ],
+  "images": [
+    "https://seppukun-create.github.io/reisei-deadlock-mods/images/yamato-cover.webp"
+  ],
+  "release": {
+    "id": "yamato-release-1",
+    "contentRevision": "yamato-revision-1",
+    "version": "1.0.0",
+    "artifacts": [
+      {
+        "id": "yamato-skin-1-zip",
+        "filename": "Yamato_Skin_1.zip",
+        "format": "zip",
+        "download": {
+          "url": "../files/Yamato_Skin_1.zip"
+        },
+        "size": 30980082,
+        "hashes": {
+          "sha256": "4435123c2af47b4310c715aab88f85d1034ddf21e5ac19657fa0e5e71f79411b"
+        }
+      },
+      {
+        "id": "yamato-skin-2-zip",
+        "filename": "Yamato_Skin_2.zip",
+        "format": "zip",
+        "download": {
+          "url": "../files/Yamato_Skin_2.zip"
+        },
+        "size": 39031465,
+        "hashes": {
+          "sha256": "12e47be02a55cda5a62fef574da9dd55412c8c0b2d33b083a8592ab5d809f5b4"
+        }
+      },
+      {
+        "id": "yamato-skin-3-zip",
+        "filename": "Yamato_Skin_3.zip",
+        "format": "zip",
+        "download": {
+          "url": "../files/Yamato_Skin_3.zip"
+        },
+        "size": 54083682,
+        "hashes": {
+          "sha256": "a494880f42a64392a4e41d393a1f83fe74182ddb5dd0ef3f57543dc44e8d09ba"
+        }
+      },
+      {
+        "id": "yamato-skin-4-zip",
+        "filename": "Yamato_Skin_4.zip",
+        "format": "zip",
+        "download": {
+          "url": "../files/Yamato_Skin_4.zip"
+        },
+        "size": 60310864,
+        "hashes": {
+          "sha256": "d7dd8171155855c34e8afd62d4490dbea8d16b53b460ca66718f2e3c87c269a1"
+        }
+      }
+    ],
+    "installation": {
+      "mode": "components",
+      "components": [
+        {
+          "id": "skin-1",
+          "label": "YAMATO_RED",
+          "files": [
+            {
+              "artifactId": "yamato-skin-1-zip",
+              "path": "Yamato_Skin_1.vpk"
+            }
+          ]
+        },
+        {
+          "id": "skin-2",
+          "label": "YAMATO_BLUE",
+          "files": [
+            {
+              "artifactId": "yamato-skin-2-zip",
+              "path": "Yamato_Skin_2.vpk"
+            }
+          ]
+        },
+        {
+          "id": "skin-3",
+          "label": "YAMATO_BLACK-RED",
+          "files": [
+            {
+              "artifactId": "yamato-skin-3-zip",
+              "path": "Yamato_Skin_3.vpk"
+            }
+          ]
+        },
+        {
+          "id": "skin-4",
+          "label": "YAMATO_WHITE",
+          "files": [
+            {
+              "artifactId": "yamato-skin-4-zip",
+              "path": "Yamato_Skin_4.vpk"
+            }
+          ]
+        }
+      ],
+      "requiredComponents": [],
+      "choiceGroups": [
+        {
+          "id": "skin-color",
+          "label": "Choose your skin",
+          "minSelections": 1,
+          "maxSelections": 1,
+          "componentIds": [
+            "skin-1",
+            "skin-2",
+            "skin-3",
+            "skin-4"
+          ],
+          "defaultComponentIds": [
+            "skin-1"
+          ]
+        }
+      ]
+    }
+  }
+}

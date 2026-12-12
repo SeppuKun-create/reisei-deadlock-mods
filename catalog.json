@@ -1,5 +1,5 @@
 {
-  "snapshotId": "reisei-5",
+  "snapshotId": "reisei-6",
   "items": [
     {
       "id": "violet-barefoot-custom-ultimate",
@@ -7,6 +7,13 @@
       "availability": "available",
       "isNsfw": false,
       "detailUrl": "./mods/violet.json"
+    },
+    {
+      "id": "yamato",
+      "title": "Yamato - Custom Skins & Usseewa Ult",
+      "availability": "available",
+      "isNsfw": false,
+      "detailUrl": "./mods/yamato.json"
     }
   ]
 }
